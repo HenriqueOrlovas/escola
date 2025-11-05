@@ -1,0 +1,2 @@
+C:\Users\batis\Downloads\Escola\obj\Debug\Escola.csproj.AssemblyReference.cache
+C:\Users\batis\Downloads\Escola\obj\Debug\Escola.csproj.CoreCompileInputs.cache
